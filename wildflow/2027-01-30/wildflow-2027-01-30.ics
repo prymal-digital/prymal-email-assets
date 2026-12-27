@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PRYMAL//WildFlow//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wildflow-2027-01-30@prymal.world
+DTSTAMP:20261227T200000Z
+DTSTART:20270130T180000Z
+DTEND:20270130T220000Z
+SUMMARY:WildFlow Barcelona
+LOCATION:Barcelona\, Spain (Secret Location)
+DESCRIPTION:WildFlow returns to Barcelona on Saturday 30 January 2027. Caca
+ o\, breathwork and conscious dance\, guided by electronic music.\n\nTicket
+ s open on 2 January\, first in our WhatsApp community for 24 hours: https:
+ //chat.whatsapp.com/HR7s6jwDeXs1oFML4US5rb?s=cl&p=i&mlu=4&ilr=4&iam=2
+URL:https://www.prymal.world/wildflow
+END:VEVENT
+END:VCALENDAR
